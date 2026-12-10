@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>San Andrés 2027 — Guía GPS 100% Operativa (2 Adultos)</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['"Outfit"', 'sans-serif'],
+                    },
+                    colors: {
+                        deepsea: '#032030',
+                        reef: '#0A4B78',
+                        lagoon: '#0081A7',
+                        turquoise: '#00AFB9',
+                        mint: '#06D6A0',
+                        sand: '#FDF9F3',
+                        warm: '#F5EFE6',
+                        coral: '#F07167',
+                        gold: '#F59E0B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #FDF9F3;
+            color: #0F172A;
+            padding-bottom: 5.5rem;
+        }
+        @media (min-width: 1024px) {
+            body { padding-bottom: 0; }
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #032030 0%, #0A4B78 46%, #0081A7 80%, #00AFB9 100%);
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+        }
+        .nav-tab-active {
+            background: linear-gradient(135deg, #0081A7, #00AFB9);
+            color: #ffffff !important;
+            box-shadow: 0 4px 12px rgba(0, 175, 185, 0.35);
+            border-color: transparent !important;
+        }
+        .mobile-nav-active {
+            color: #00AFB9 !important;
+            font-weight: 800;
+        }
+        .pill-active {
+            background-color: #032030;
+            color: #ffffff !important;
+            border-color: #032030 !important;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        input[type="checkbox"]:checked + div .task-title,
+        input[type="checkbox"]:checked + .task-title {
+            text-decoration: line-through;
+            color: #94A3B8;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-turquoise/30 selection:text-deepsea">
+
+    <!-- ========================================================= -->
+    <!-- BARRA DE NAVEGACIÓN SUPERIOR (DESKTOP & HEADER MÓVIL)     -->
+    <!-- ========================================================= -->
+    <header class="sticky top-0 z-50 bg-deepsea/95 backdrop-blur-md border-b border-white/10 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 gap-3">
+                <!-- Logo / Brand -->
+                <button onclick="switchSection('inicio')" class="flex items-center gap-2.5 text-left group shrink-0">
+                    <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-turquoise to-mint flex items-center justify-center text-deepsea shadow-md group-hover:scale-105 transition">
+                        <i data-lucide="compass" class="w-5 h-5"></i>
+                    </span>
+                    <div>
+                        <span class="font-display font-bold text-base sm:text-lg tracking-tight block leading-none">San Andrés 2027</span>
+                        <span class="text-[11px] text-turquoise font-semibold">Guía GPS 100% Operativa · 2 Adultos</span>
+                    </div>
+                </button>
+
+                <!-- Desktop Navigation (7 pestañas) -->
+                <nav class="hidden lg:flex items-center gap-1 text-xs font-bold">
+                    <button onclick="switchSection('inicio')" data-nav="inicio" class="nav-btn px-3 py-2 rounded-xl transition hover:bg-white/10">Inicio y Tarjeta</button>
+                    <button onclick="switchSection('itinerario')" data-nav="itinerario" class="nav-btn px-3 py-2 rounded-xl transition hover:bg-white/10">Itinerario GPS</button>
+                    <button onclick="switchSection('moverse')" data-nav="moverse" class="nav-btn px-3 py-2 rounded-xl transition hover:bg-white/10">Cómo Moverse</button>
+                    <button onclick="switchSection('tours')" data-nav="tours" class="nav-btn px-3 py-2 rounded-xl transition hover:bg-white/10">Tours y Actividades</button>
+                    <button onclick="switchSection('comida')" data-nav="comida" class="nav-btn px-3 py-2 rounded-xl transition hover:bg-white/10">Comida y Rumba</button>
+                    <button onclick="switchSection('fotos')" data-nav="fotos" class="nav-btn px-3 py-2 rounded-xl transition hover:bg-white/10">Spots de Fotos</button>
+                    <button onclick="switchSection('presupuesto')" data-nav="presupuesto" class="nav-btn px-3 py-2 rounded-xl transition hover:bg-white/10">Presupuesto y Check</button>
+                </nav>
+
+                <!-- Badge Rápido -->
+                <div class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-full bg-mint/15 border border-mint/40 text-mint text-[11px] font-bold shrink-0">
+                    <i data-lucide="piggy-bank" class="w-3.5 h-3.5"></i>
+                    <span class="hidden sm:inline">Ahorro:</span> $1.22M
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========================================================= -->
+    <!-- NAVEGACIÓN INFERIOR MÓVIL (MOBILE-FIRST POCKET GUIDE)     -->
+    <!-- ========================================================= -->
+    <nav class="lg:hidden fixed bottom-0 inset-x-0 z-50 bg-deepsea/95 backdrop-blur-md border-t border-white/15 text-slate-300">
+        <div class="flex items-center overflow-x-auto no-scrollbar px-2 py-2 gap-1">
+            <button onclick="switchSection('inicio')" data-mnav="inicio" class="mnav-btn shrink-0 flex flex-col items-center justify-center px-3 py-1 rounded-xl text-[10px] min-w-[68px]">
+                <i data-lucide="home" class="w-4 h-4 mb-0.5"></i><span>Inicio</span>
+            </button>
+            <button onclick="switchSection('itinerario')" data-mnav="itinerario" class="mnav-btn shrink-0 flex flex-col items-center justify-center px-3 py-1 rounded-xl text-[10px] min-w-[68px]">
+                <i data-lucide="map-pinned" class="w-4 h-4 mb-0.5"></i><span>GPS</span>
+            </button>
+            <button onclick="switchSection('moverse')" data-mnav="moverse" class="mnav-btn shrink-0 flex flex-col items-center justify-center px-3 py-1 rounded-xl text-[10px] min-w-[68px]">
+                <i data-lucide="bike" class="w-4 h-4 mb-0.5"></i><span>Moverse</span>
+            </button>
+            <button onclick="switchSection('tours')" data-mnav="tours" class="mnav-btn shrink-0 flex flex-col items-center justify-center px-3 py-1 rounded-xl text-[10px] min-w-[68px]">
+                <i data-lucide="waves" class="w-4 h-4 mb-0.5"></i><span>Tours</span>
+            </button>
+            <button onclick="switchSection('comida')" data-mnav="comida" class="mnav-btn shrink-0 flex flex-col items-center justify-center px-3 py-1 rounded-xl text-[10px] min-w-[68px]">
+                <i data-lucide="utensils" class="w-4 h-4 mb-0.5"></i><span>Comida</span>
+            </button>
+            <button onclick="switchSection('fotos')" data-mnav="fotos" class="mnav-btn shrink-0 flex flex-col items-center justify-center px-3 py-1 rounded-xl text-[10px] min-w-[68px]">
+                <i data-lucide="camera" class="w-4 h-4 mb-0.5"></i><span>Fotos</span>
+            </button>
+            <button onclick="switchSection('presupuesto')" data-mnav="presupuesto" class="mnav-btn shrink-0 flex flex-col items-center justify-center px-3 py-1 rounded-xl text-[10px] min-w-[68px]">
+                <i data-lucide="wallet" class="w-4 h-4 mb-0.5"></i><span>Presup.</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========================================================= -->
+    <!-- CONTENEDOR PRINCIPAL                                      -->
+    <!-- ========================================================= -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 min-h-[82vh]">
+
+        <!-- ======================================================= -->
+        <!-- PESTAÑA 1: INICIO Y TARJETA DE TURISMO                  -->
+        <!-- ======================================================= -->
+        <section id="sec-inicio" class="app-section space-y-6">
+            <!-- Hero -->
+            <div class="hero-bg text-white rounded-3xl p-6 sm:p-9 shadow-xl relative overflow-hidden">
+                <div class="absolute -top-24 -right-24 w-80 h-80 bg-mint/20 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-20 -left-20 w-72 h-72 bg-coral/20 rounded-full blur-3xl pointer-events-none"></div>
+
+                <div class="relative z-10 flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+                    <div>
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 border border-white/25 text-xs font-bold mb-3">
+                            <span class="w-2 h-2 rounded-full bg-mint animate-pulse"></span>
+                            Vie 8 Ene – Mar 12 Ene 2027 · 2 Adultos · 100% San Andrés
+                        </div>
+                        <h1 class="font-display text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+                            San Andrés <span class="text-transparent bg-clip-text bg-gradient-to-r from-turquoise via-mint to-white">Guía GPS Operativa</span>
+                        </h1>
+                        <p class="mt-3 text-slate-200 max-w-2xl text-sm sm:text-base leading-relaxed">
+                            Todo listo para tocar y llegar sin perderse: direcciones exactas, enlaces reales a Google Maps, contactos directos, transporte óptimo, Johnny Cay, Rocky Cay, Buceo, Motos Acuáticas y los mejores spots de fotos. (Sin Providencia, sin Santa Catalina y sin Cueva de Morgan).
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2.5">
+                        <button onclick="switchSection('itinerario')" class="px-5 py-3 rounded-xl bg-gradient-to-r from-coral to-gold text-white font-bold text-sm shadow-lg hover:brightness-110 transition flex items-center gap-2">
+                            <i data-lucide="map-pinned" class="w-4 h-4"></i> Abrir Itinerario GPS
+                        </button>
+                        <button onclick="switchSection('tours')" class="px-5 py-3 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white font-bold text-sm transition flex items-center gap-2">
+                            <i data-lucide="phone-call" class="w-4 h-4"></i> Contactos & Tours
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Banner Ahorro Providencia -->
+                <div class="relative z-10 mt-6 glass rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div class="flex items-start gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-mint/20 border border-mint/40 flex items-center justify-center text-mint shrink-0">
+                            <i data-lucide="piggy-bank" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h2 class="font-display font-bold text-sm sm:text-base text-white">Ahorro confirmado: $1.226.400 COP en vuelos internos</h2>
+                            <p class="text-xs text-slate-200 mt-0.5">Al descartar Providencia y Santa Catalina, ese dinero queda libre para disfrutar Buceo, Motos Acuáticas, cenas top y cero afanes en San Andrés.</p>
+                        </div>
+                    </div>
+                    <span class="self-start sm:self-center shrink-0 px-3 py-1.5 rounded-xl bg-white/15 text-xs font-bold border border-white/20">🚫 Sin Cueva de Morgan</span>
+                </div>
+            </div>
+
+            <!-- GUÍA CRÍTICA DE TARJETA DE TURISMO -->
+            <div class="bg-white rounded-3xl border-2 border-coral/50 shadow-md p-5 sm:p-7">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-4 border-b border-slate-100">
+                    <div class="flex items-center gap-3">
+                        <span class="w-11 h-11 rounded-2xl bg-rose-100 text-rose-600 flex items-center justify-center shrink-0">
+                            <i data-lucide="shield-alert" class="w-6 h-6"></i>
+                        </span>
+                        <div>
+                            <span class="text-[11px] font-extrabold uppercase tracking-wider text-rose-600">Alerta Crítica · Escala de 45 min en Medellín</span>
+                            <h2 class="font-display text-xl sm:text-2xl font-extrabold text-deepsea">Guía de Tarjeta de Turismo (OCCRE)</h2>
+                        </div>
+                    </div>
+                    <div class="px-4 py-2 rounded-2xl bg-warm border border-slate-200 text-xs">
+                        <span class="text-slate-500 block">Ref. 2026 (sujeto a ajuste UVT ene 2027)</span>
+                        <strong class="text-deepsea text-sm">$153.000 COP / pers · $306.000 los 2</strong>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-5">
+                    <!-- Opción 1 -->
+                    <div class="p-4 sm:p-5 rounded-2xl bg-emerald-50/70 border border-mint/50 flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-mint text-deepsea mb-2">⭐ OPCIÓN #1 RECOMENDADA (ONLINE)</span>
+                            <h3 class="font-display font-bold text-base text-deepsea">Comprar en línea antes de viajar</h3>
+                            <p class="text-xs text-slate-700 mt-1.5 leading-relaxed">
+                                Ingresa al portal oficial de la Gobernación de San Andrés, realiza el pago para los 2 adultos y <strong>guarda el comprobante PDF en el celular e impreso</strong>. Así pasas directo a tu conexión en Medellín sin hacer ninguna fila.
+                            </p>
+                        </div>
+                        <a href="https://ventanilla.sanandres.gov.co/" target="_blank" rel="noopener noreferrer"
+                           class="mt-4 w-full py-2.5 px-4 rounded-xl bg-deepsea text-white text-xs font-bold text-center hover:bg-reef transition flex items-center justify-center gap-2">
+                            Ir al Portal Oficial Gobernación <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+
+                    <!-- Opción 2 -->
+                    <div class="p-4 sm:p-5 rounded-2xl bg-amber-50/70 border border-amber-300/70 flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-amber-400 text-deepsea mb-2">✈️ OPCIÓN #2 EN BOGOTÁ (EL DORADO)</span>
+                            <h3 class="font-display font-bold text-base text-deepsea">Comprar en módulo Avianca en BOG antes del 1er vuelo</h3>
+                            <p class="text-xs text-slate-700 mt-1.5 leading-relaxed">
+                                Si prefieres comprarla presencialmente, llega <strong>2.5 horas antes (hacia la 1:15 PM)</strong> al Aeropuerto El Dorado y cómprala en el mostrador/módulo de Avianca ANTES de abordar el vuelo BOG–MDE.
+                            </p>
+                        </div>
+                        <div class="mt-4 p-2.5 rounded-xl bg-rose-100/80 border border-rose-200 text-[11px] font-bold text-rose-900">
+                            🚨 NO dejarla para Medellín (MDE): 45 min de escala NO alcanzan para salir y hacer fila.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-4 p-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-xs text-slate-700 flex flex-wrap items-center gap-x-6 gap-y-2">
+                    <span><strong>📄 Documentos:</strong> Cédula vigente + tiquete ida y vuelta.</span>
+                    <span><strong>🛬 Al aterrizar en ADZ:</strong> Entregar comprobante de la Tarjeta de Turismo en el control de ingreso.</span>
+                </div>
+            </div>
+
+            <!-- VUELOS Y HOSPEDAJE FIJOS -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+                <!-- Vuelo Ida -->
+                <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="inline-flex items-center gap-1.5 text-xs font-bold px-2.5 py-1 rounded-lg bg-lagoon/10 text-lagoon">
+                                <i data-lucide="plane-takeoff" class="w-3.5 h-3.5"></i> Vuelo Ida (Fijo)
+                            </span>
+                            <span class="text-xs font-bold text-slate-500">Vie 8 Ene 2027</span>
+                        </div>
+                        <div class="space-y-3 mt-3">
+                            <div class="flex items-center justify-between">
+                                <div><p class="font-display font-extrabold text-xl text-deepsea">15:45</p><p class="text-xs text-slate-500">BOG · El Dorado</p></div>
+                                <div class="text-center"><p class="text-[11px] font-bold text-lagoon">AV 9324</p><div class="w-16 h-0.5 bg-slate-200 my-1"></div><p class="text-[10px] text-slate-400">Avianca</p></div>
+                                <div class="text-right"><p class="font-display font-extrabold text-xl text-deepsea">16:50</p><p class="text-xs text-slate-500">MDE · Medellín</p></div>
+                            </div>
+                            <div class="bg-rose-50 border border-rose-200 rounded-xl p-2.5 text-[11px] text-rose-900 font-semibold flex items-center gap-2">
+                                <i data-lucide="timer" class="w-4 h-4 text-rose-600 shrink-0"></i>
+                                Escala corta de 45 min en MDE — ir directo a puerta de embarque.
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div><p class="font-display font-extrabold text-xl text-deepsea">17:35</p><p class="text-xs text-slate-500">MDE · Medellín</p></div>
+                                <div class="text-center"><p class="text-[11px] font-bold text-lagoon">AV 8440</p><div class="w-16 h-0.5 bg-slate-200 my-1"></div><p class="text-[10px] text-slate-400">Avianca</p></div>
+                                <div class="text-right"><p class="font-display font-extrabold text-xl text-deepsea">19:25</p><p class="text-xs text-slate-500">ADZ · San Andrés</p></div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ6cLpdAimBY8RLQWm0QoMloM" target="_blank" rel="noopener noreferrer"
+                       class="mt-4 w-full py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-deepsea text-xs font-bold text-center transition flex items-center justify-center gap-1.5">
+                        📍 Abrir Aeropuerto ADZ (Av. Colón) en Maps
+                    </a>
+                </div>
+
+                <!-- Vuelo Regreso -->
+                <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="inline-flex items-center gap-1.5 text-xs font-bold px-2.5 py-1 rounded-lg bg-coral/15 text-coral">
+                                <i data-lucide="plane-landing" class="w-3.5 h-3.5"></i> Vuelo Regreso (Fijo)
+                            </span>
+                            <span class="text-xs font-bold text-slate-500">Mar 12 Ene 2027</span>
+                        </div>
+                        <div class="my-7 flex items-center justify-between">
+                            <div><p class="font-display font-extrabold text-2xl text-deepsea">08:40</p><p class="text-xs text-slate-500">ADZ · San Andrés</p></div>
+                            <div class="text-center">
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-mint/15 text-emerald-700">Directo</span>
+                                <p class="text-[11px] font-bold text-lagoon mt-1">AV 9445</p>
+                                <div class="w-20 h-0.5 bg-slate-200 my-1"></div>
+                                <p class="text-[10px] text-slate-400">2h 05m</p>
+                            </div>
+                            <div class="text-right"><p class="font-display font-extrabold text-2xl text-deepsea">10:45</p><p class="text-xs text-slate-500">BOG · El Dorado</p></div>
+                        </div>
+                        <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 text-xs text-amber-950">
+                            <strong>⏰ Salida obligatoria:</strong> Salir del alojamiento máximo a las <strong>06:15 AM</strong> (llegar 06:30 AM a ADZ por filas de enero).
+                        </div>
+                    </div>
+                    <p class="mt-4 pt-3 border-t border-slate-100 text-[11px] text-slate-500">
+                        🧳 Empacar el lunes en la noche y confirmar taxi con recepción/anfitrión.
+                    </p>
+                </div>
+
+                <!-- Hospedaje Confirmado -->
+                <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="inline-flex items-center gap-1.5 text-xs font-bold px-2.5 py-1 rounded-lg bg-mint/15 text-emerald-700">
+                                <i data-lucide="home" class="w-3.5 h-3.5"></i> Hospedaje Confirmado
+                            </span>
+                            <span class="text-xs font-bold text-slate-500">4 Noches</span>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl text-deepsea">La Voz de las Islas Guest House</h3>
+                        <p class="text-xs text-slate-600 mt-1.5">
+                            <strong>Dirección:</strong> Studio No. 1, Av. Los Libertadores #3A-73.<br>
+                            <span class="text-lagoon font-semibold">A 2 cuadras (5 min caminando) de Playa Spratt Bight y el Malecón Peatonal.</span>
+                        </p>
+                        <div class="mt-4 flex flex-wrap gap-2">
+                            <a href="tel:+573167873585" class="flex-1 py-2 px-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold text-center hover:bg-emerald-100 transition">
+                                📞 316 787 3585
+                            </a>
+                            <a href="https://wa.me/573167873585" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 px-3 rounded-xl bg-emerald-600 text-white text-xs font-bold text-center hover:bg-emerald-700 transition">
+                                💬 WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                    <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJFfEPIb6lBY8R-xqfBTl3qJE" target="_blank" rel="noopener noreferrer"
+                       class="mt-4 w-full py-2.5 px-4 rounded-xl bg-deepsea text-white text-xs font-bold text-center hover:bg-reef transition flex items-center justify-center gap-2">
+                        📍 Abrir Hospedaje en Google Maps
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================= -->
+        <!-- PESTAÑA 2: ITINERARIO GPS DÍA A DÍA                     -->
+        <!-- ======================================================= -->
+        <section id="sec-itinerario" class="app-section hidden space-y-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-lagoon">Hoja de Ruta con Enlaces GPS</span>
+                    <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-deepsea mt-1">Itinerario GPS Día a Día</h2>
+                    <p class="text-sm text-slate-600 mt-1">Cada parada incluye distancia desde tu hospedaje, transporte óptimo y botón directo a Google Maps.</p>
+                </div>
+                <div class="bg-white rounded-2xl p-3.5 border border-slate-200/80 shadow-sm min-w-[240px]">
+                    <div class="flex items-center justify-between text-xs font-bold mb-1.5">
+                        <span class="text-deepsea">Avance completado</span>
+                        <span id="itin-progress-label" class="text-lagoon">0%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                        <div id="itin-progress-bar" class="h-full bg-gradient-to-r from-lagoon via-turquoise to-mint transition-all duration-300" style="width: 0%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pestañas de Días -->
+            <div id="day-tabs" class="flex gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+
+            <!-- Contenido del Día -->
+            <div id="day-panel" class="bg-white rounded-3xl shadow-sm border border-slate-200/80 p-5 sm:p-7"></div>
+        </section>
+
+        <!-- ======================================================= -->
+        <!-- PESTAÑA 3: CÓMO MOVERSE                                 -->
+        <!-- ======================================================= -->
+        <section id="sec-moverse" class="app-section hidden space-y-6">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-lagoon">Logística Inteligente</span>
+                <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-deepsea mt-1">Cómo Moverse por San Andrés</h2>
+                <p class="text-sm text-slate-600 mt-1">La mejor opción según el día para ahorrar tiempo, dinero y evitar contratiempos.</p>
+            </div>
+
+            <!-- Tarjetas Comparativas -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- A pie -->
+                <div class="bg-white rounded-3xl p-5 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs font-extrabold px-2.5 py-1 rounded-lg bg-mint/15 text-emerald-700">⭐ Centro & Muelles</span>
+                            <span class="font-display font-extrabold text-emerald-600">GRATIS</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-deepsea">🚶‍♂️ A Pie (Centro, Malecón, Muelles)</h3>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                            Desde <strong>La Voz de las Islas (Av. Libertadores #3A-73)</strong> todo el centro, Playa Spratt Bight, Malecón Peatonal, restaurantes y muelles quedan a <strong>5–12 min caminando</strong>.
+                        </p>
+                    </div>
+                    <p class="mt-4 pt-3 border-t border-slate-100 text-[11px] font-semibold text-lagoon">Mejor para: Viernes noche, Sábado (muelles y cena), Lunes tarde (Duty Free).</p>
+                </div>
+
+                <!-- Moto 110cc -->
+                <div class="bg-white rounded-3xl p-5 shadow-sm border-2 border-turquoise flex flex-col justify-between relative">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs font-extrabold px-2.5 py-1 rounded-lg bg-turquoise/15 text-lagoon">🏆 Mejor Calidad/Precio (2)</span>
+                            <span class="font-display font-extrabold text-deepsea">$120k–$180k</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-deepsea">🛵 Moto 110cc (Vuelta a la Isla)</h3>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                            Jornada 9 AM – 6 PM (~$120.000–$180.000 COP, o ~$220.000 por 24h) + ~$15.000 gasolina. <strong>Cero trancones y parqueo súper fácil</strong> en Rocky Cay, San Luis y West View.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-[11px] text-amber-900 bg-amber-50 p-2.5 rounded-xl">
+                        <strong>Requisito:</strong> Licencia de conducción vigente de moto + cédula original.
+                    </div>
+                </div>
+
+                <!-- Mulita -->
+                <div class="bg-white rounded-3xl p-5 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs font-extrabold px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700">⛱️ Mayor Comodidad</span>
+                            <span class="font-display font-extrabold text-deepsea">$250k–$350k</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-deepsea">🛺 Mulita / Carrito de Golf</h3>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                            Jornada 9 AM – 6 PM. Ideal si prefieren techo contra el sol o lluvia y espacio extra para morrales y equipo de careteo.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-[11px] text-amber-900 bg-amber-50 p-2.5 rounded-xl">
+                        <strong>Requisito:</strong> Licencia de carro vigente. Tomar video/fotos al recibir y devolver con tanque lleno.
+                    </div>
+                </div>
+
+                <!-- Bus local -->
+                <div class="bg-white rounded-3xl p-5 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs font-extrabold px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">💵 Opción Económica</span>
+                            <span class="font-display font-extrabold text-deepsea">$4k–$5k / trayecto</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-deepsea">🚌 Bus Local (Transporte Público)</h3>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                            Recorre toda la Av. Circunvalar pasando por San Luis, Rocky Cay y West View. Excelente alternativa si no cuentan con licencia de conducción.
+                        </p>
+                    </div>
+                    <p class="mt-4 pt-3 border-t border-slate-100 text-[11px] text-slate-500">Se paga en efectivo directo al conductor.</p>
+                </div>
+
+                <!-- Taxis -->
+                <div class="bg-white rounded-3xl p-5 shadow-sm border border-slate-200/80 flex flex-col justify-between md:col-span-2 lg:col-span-2">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs font-extrabold px-2.5 py-1 rounded-lg bg-amber-100 text-amber-800">✈️ Aeropuerto & Nocturnos</span>
+                            <span class="font-display font-extrabold text-deepsea">$25k–$35k / trayecto</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-deepsea">🚕 Taxis Oficiales</h3>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                            Trayecto Aeropuerto ADZ ↔ La Voz de las Islas (~5–8 min, $25.000–$30.000 COP) o Centro ↔ San Luis (~$30.000–$35.000 COP).
+                        </p>
+                    </div>
+                    <div class="mt-4 p-3 rounded-xl bg-rose-50 border border-rose-200 text-xs font-bold text-rose-900">
+                        ⚠️ Regla de oro: Los taxis en San Andrés NO usan taxímetro. Acuerda SIEMPRE la tarifa con el conductor ANTES de subirte.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================= -->
+        <!-- PESTAÑA 4: TOURS, AGENCIAS Y ACTIVIDADES ACUÁTICAS      -->
+        <!-- ======================================================= -->
+        <section id="sec-tours" class="app-section hidden space-y-8">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-lagoon">Sin Intermediarios Informales</span>
+                <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-deepsea mt-1">Dónde Comprar Tours & Actividades Acuáticas</h2>
+                <p class="text-sm text-slate-600 mt-1">Operadores verificados con RNT, teléfonos directos, WhatsApp y precios reales.</p>
+            </div>
+
+            <!-- Cómo comprar mejor -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="p-4 rounded-2xl bg-emerald-50 border border-mint/60">
+                    <span class="text-xs font-extrabold text-emerald-800 block mb-1">✅ 1. Agencia con RNT por WhatsApp</span>
+                    <p class="text-xs text-slate-700 leading-relaxed">Reservar 1–2 días antes te garantiza cupo en temporada alta de enero, lancha segura y horario fijo para Johnny Cay, Buceo o Jet Ski.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-sky-50 border border-turquoise/50">
+                    <span class="text-xs font-extrabold text-lagoon block mb-1">⚓ 2. Directo en Muelle (8:30 AM)</span>
+                    <p class="text-xs text-slate-700 leading-relaxed">Ir directo a la Cooperativa de Lancheros en Muelle Casa de la Cultura o Marina Toninos te permite comprar sin recargos el mismo día.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-rose-50 border border-rose-200">
+                    <span class="text-xs font-extrabold text-rose-700 block mb-1">🚫 3. Evitar revendedores callejeros</span>
+                    <p class="text-xs text-slate-700 leading-relaxed">No compres a vendedores informales sin RNT en la calle; suelen prometer tours "VIP" que luego juntan en lanchas sobrecargadas.</p>
+                </div>
+            </div>
+
+            <!-- Actividades Acuáticas Estrella -->
+            <div>
+                <h3 class="font-display text-xl font-extrabold text-deepsea mb-4 flex items-center gap-2">
+                    <i data-lucide="waves" class="w-5 h-5 text-lagoon"></i> Actividades Acuáticas Imperdibles
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="bg-white rounded-3xl p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-lagoon/10 text-lagoon">~$350.000 COP / 1 hora</span>
+                            <h4 class="font-display font-bold text-base text-deepsea mt-2">🚤 Motos Acuáticas (Jet Ski)</h4>
+                            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Salidas por la Bahía o Rocky Cay de 10 AM a 5 PM (también opción 30 min). Hasta 2 personas en 1 moto según permiso marítimo del día.</p>
+                        </div>
+                        <p class="mt-3 pt-2 border-t border-slate-100 text-[11px] font-semibold text-lagoon">Ideal: Lunes 11 a las 3:00 PM.</p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-lagoon/10 text-lagoon">~$230.000 COP / pers</span>
+                            <h4 class="font-display font-bold text-base text-deepsea mt-2">🤿 Buceo (Minicurso PADI)</h4>
+                            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Sin experiencia previa, máx. 3 alumnos por instructor. Incluye equipo, bote, seguro y fotos en Blue Life.</p>
+                        </div>
+                        <p class="mt-3 pt-2 border-t border-slate-100 text-[11px] font-bold text-rose-700">⚠️ Terminar antes de 12:30 PM el lunes (regla >18h antes de volar).</p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-mint/15 text-emerald-700">Gratis a $10.000 COP</span>
+                            <h4 class="font-display font-bold text-base text-deepsea mt-2">🐠 Careteo (Snorkel)</h4>
+                            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Mejores puntos: West View (~$10k), La Piscinita (~$10k), Rocky Cay (gratis) y Cayo Acuario (en tour).</p>
+                        </div>
+                        <p class="mt-3 pt-2 border-t border-slate-100 text-[11px] font-semibold text-emerald-700">💡 Comprar careta propia en el centro (~$40k–$60k) ahorra alquileres.</p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">$80k – $230k / pers</span>
+                            <h4 class="font-display font-bold text-base text-deepsea mt-2">🪂 Parasailing & 🛶 Kayak</h4>
+                            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed"><strong>Parasailing:</strong> ~$230.000 COP/p sobre los 7 colores.<br><strong>Kayak Transparente:</strong> ~$80.000–$100.000 COP/p en Manglares de Old Point.</p>
+                        </div>
+                        <p class="mt-3 pt-2 border-t border-slate-100 text-[11px] font-semibold text-lagoon">Alternativas top para la tarde del lunes.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Directorio de Operadores y Muelles -->
+            <div>
+                <h3 class="font-display text-xl font-extrabold text-deepsea mb-4 flex items-center gap-2">
+                    <i data-lucide="phone-call" class="w-5 h-5 text-lagoon"></i> Directorio de Muelles y Operadores Verificados
+                </h3>
+                <div id="operators-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+            </div>
+        </section>
+
+        <!-- ======================================================= -->
+        <!-- PESTAÑA 5: COMIDA, MALECONES Y RUMBA                    -->
+        <!-- ======================================================= -->
+        <section id="sec-comida" class="app-section hidden space-y-6">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-lagoon">Sabores, Horarios Reales & GPS</span>
+                <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-deepsea mt-1">Comida, Malecones y Vida Nocturna</h2>
+                <p class="text-sm text-slate-600 mt-1">Con alertas de días cerrados (domingos/lunes), teléfonos y botón directo a Google Maps.</p>
+            </div>
+
+            <!-- Filtros -->
+            <div id="food-filters" class="flex gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+
+            <!-- Grid -->
+            <div id="food-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+        </section>
+
+        <!-- ======================================================= -->
+        <!-- PESTAÑA 6: SPOTS DE FOTOS                               -->
+        <!-- ======================================================= -->
+        <section id="sec-fotos" class="app-section hidden space-y-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-lagoon">Álbum en Pareja</span>
+                    <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-deepsea mt-1">Spots de Fotos Imperdibles 📸</h2>
+                    <p class="text-sm text-slate-600 mt-1">Mejor hora de luz, tip de encuadre, enlace GPS y checklist para marcar cada foto tomada.</p>
+                </div>
+                <div class="bg-white rounded-2xl px-4 py-3 border border-slate-200 shadow-sm flex items-center gap-3">
+                    <span class="text-xs font-bold text-slate-500">Fotos tomadas:</span>
+                    <span id="photos-counter" class="font-display font-extrabold text-lg text-lagoon">0 / 8</span>
+                </div>
+            </div>
+
+            <div id="photos-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+        </section>
+
+        <!-- ======================================================= -->
+        <!-- PESTAÑA 7: PRESUPUESTO Y CHECKLIST                      -->
+        <!-- ======================================================= -->
+        <section id="sec-presupuesto" class="app-section hidden space-y-8">
+            <!-- Calculadora de Presupuesto -->
+            <div class="space-y-5">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-lagoon">Finanzas en Destino · 2 Adultos</span>
+                        <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-deepsea mt-1">Calculadora de Presupuesto (COP)</h2>
+                        <p class="text-sm text-slate-600 mt-1">Activa o desactiva actividades (como Buceo o Jet Ski) y edita cualquier monto en tiempo real.</p>
+                    </div>
+                    <button onclick="resetBudgetDefaults()" class="self-start md:self-auto px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-600 hover:text-deepsea transition flex items-center gap-1.5">
+                        <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i> Restablecer valores
+                    </button>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <div class="lg:col-span-2 bg-white rounded-3xl shadow-sm border border-slate-200/80 p-5 sm:p-6">
+                        <div id="budget-rows" class="divide-y divide-slate-100"></div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="bg-deepsea text-white rounded-3xl p-6 shadow-xl">
+                            <span class="text-xs font-bold uppercase tracking-wider text-turquoise">Total Estimado (2 Adultos)</span>
+                            <p id="budget-total-2" class="font-display text-3xl sm:text-4xl font-extrabold mt-1">$0 COP</p>
+                            <div class="mt-3 pt-3 border-t border-white/10 flex items-center justify-between">
+                                <span class="text-xs text-slate-300">Por persona:</span>
+                                <span id="budget-total-1" class="font-display font-bold text-lg text-mint">$0 COP</span>
+                            </div>
+                            <div class="mt-4">
+                                <div id="budget-bar" class="w-full h-3 rounded-full bg-white/10 overflow-hidden flex"></div>
+                            </div>
+                            <div id="budget-legend" class="mt-4 space-y-2 text-xs"></div>
+                        </div>
+
+                        <div class="bg-emerald-50 border-2 border-mint/60 rounded-3xl p-5 text-emerald-950">
+                            <span class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-700 block">Ahorro por descartar Providencia</span>
+                            <strong class="font-display text-xl text-emerald-950 block mt-0.5">$1.226.400 COP</strong>
+                            <p class="text-xs mt-1 text-emerald-900">Ese ahorro cubre el Buceo (2 pers), el Jet Ski (1h) y el Tour VIP a Cayos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Checklist Pre-Viaje -->
+            <div class="bg-white rounded-3xl shadow-sm border border-slate-200/80 p-6 sm:p-8">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-lagoon">Guardado Automático</span>
+                        <h3 class="font-display text-2xl font-extrabold text-deepsea mt-0.5">Checklist Inteligente Pre-Viaje</h3>
+                    </div>
+                    <div class="text-left sm:text-right">
+                        <span id="check-pct" class="font-display font-extrabold text-3xl text-lagoon">0%</span>
+                        <span class="block text-xs text-slate-500 font-medium">Listo para despegar</span>
+                    </div>
+                </div>
+
+                <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden mb-6">
+                    <div id="check-bar" class="h-full bg-gradient-to-r from-lagoon via-turquoise to-mint transition-all duration-300" style="width: 0%"></div>
+                </div>
+
+                <div id="checklist-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6"></div>
+
+                <form onsubmit="addCustomChecklist(event)" class="flex flex-col sm:flex-row gap-2.5 pt-4 border-t border-slate-100">
+                    <input id="custom-check-text" type="text" placeholder="Agregar recordatorio propio (ej. cargador portátil, gafas de repuesto...)" class="flex-1 px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-turquoise">
+                    <button type="submit" class="px-5 py-2.5 rounded-xl bg-deepsea text-white font-bold text-sm hover:bg-reef transition flex items-center justify-center gap-1.5">
+                        <i data-lucide="plus" class="w-4 h-4"></i> Agregar
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="hidden lg:block bg-deepsea text-slate-400 py-7 text-center text-xs border-t border-white/10 mt-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="font-display font-bold text-white text-sm">San Andrés 2027 — Guía GPS 100% Operativa (2 Adultos) 🌴</p>
+            <p class="mt-1">Vie 8 Ene – Mar 12 Ene 2027 · La Voz de las Islas Guest House · Progreso guardado automáticamente.</p>
+        </div>
+    </footer>
+
+    <script>
+        // ============================================================
+        // ESTADO GLOBAL Y PERSISTENCIA (localStorage)
+        // ============================================================
+        const STORAGE_KEY = 'sai_2027_gps_operativa_v1';
+
+        const defaultBudget = [
+            { id: 'occre', label: 'Tarjetas de Turismo OCCRE (2 adultos · ref. 2026)', cat: 'Impuestos', amount: 306000, enabled: true },
+            { id: 'taxis', label: 'Taxis Aeropuerto ADZ ↔ Hospedaje (ida y vuelta)', cat: 'Transporte', amount: 60000, enabled: true },
+            { id: 'cayos', label: 'Tour VIP Cayos (Johnny Cay + Acuario + Haynes + Manglares) + Impuesto (x2)', cat: 'Tours & Mar', amount: 290000, enabled: true },
+            { id: 'vehiculo', label: 'Alquiler Moto 110cc o Mulita (1 día) + gasolina', cat: 'Transporte', amount: 200000, enabled: true },
+            { id: 'buceo', label: 'Minicurso de Buceo Blue Life (2 adultos)', cat: 'Tours & Mar', amount: 460000, enabled: true },
+            { id: 'jetski', label: 'Motos Acuáticas / Jet Ski (1 hora · 1 moto para 2)', cat: 'Tours & Mar', amount: 350000, enabled: true },
+            { id: 'comida', label: 'Comidas, desayunos y cenas especiales (4 días x 2)', cat: 'Comida & Rumba', amount: 950000, enabled: true },
+            { id: 'rumba', label: 'Rumba, cócteles, West View y extras', cat: 'Comida & Rumba', amount: 250000, enabled: true }
+        ];
+
+        let state = loadState();
+
+        function loadState() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (raw) {
+                    const p = JSON.parse(raw);
+                    return {
+                        activeSection: p.activeSection || 'inicio',
+                        activeDay: typeof p.activeDay === 'number' ? p.activeDay : 0,
+                        completedItin: p.completedItin || {},
+                        photosTaken: p.photosTaken || {},
+                        budget: p.budget || JSON.parse(JSON.stringify(defaultBudget)),
+                        checkedItems: p.checkedItems || {},
+                        customChecklist: p.customChecklist || []
+                    };
+                }
+            } catch (e) {}
+            return {
+                activeSection: 'inicio',
+                activeDay: 0,
+                completedItin: {},
+                photosTaken: {},
+                budget: JSON.parse(JSON.stringify(defaultBudget)),
+                checkedItems: {},
+                customChecklist: []
+            };
+        }
+
+        function saveState() {
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+        }
+
+        // ============================================================
+        // NAVEGACIÓN
+        // ============================================================
+        function switchSection(secId) {
+            state.activeSection = secId;
+            saveState();
+
+            document.querySelectorAll('.app-section').forEach(el => el.classList.add('hidden'));
+            const target = document.getElementById('sec-' + secId);
+            if (target) target.classList.remove('hidden');
+
+            document.querySelectorAll('.nav-btn').forEach(b => {
+                b.classList.toggle('nav-tab-active', b.dataset.nav === secId);
+            });
+            document.querySelectorAll('.mnav-btn').forEach(b => {
+                b.classList.toggle('mobile-nav-active', b.dataset.mnav === secId);
+            });
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // ============================================================
+        // DATOS: ITINERARIO GPS (5 DÍAS)
+        // ============================================================
+        const itineraryDays = [
+            {
+                short: 'Vie 8 Ene',
+                badge: 'Llegada',
+                title: 'Llegada a San Andrés, Malecón Peatonal y Primera Cena',
+                stops: [
+                    {
+                        id: 'v1', time: '19:25', transport: '🚕 Taxi oficial (~$25k-$30k · 5-8 min)',
+                        title: 'Aterrizaje en ADZ → La Voz de las Islas Guest House',
+                        address: 'Av. Los Libertadores #3A-73 (Studio No. 1)',
+                        desc: 'Entregan comprobante de Tarjeta de Turismo al salir de ADZ, toman taxi oficial acordando tarifa antes de subir y hacen check-in.',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJFfEPIb6lBY8R-xqfBTl3qJE',
+                        mapsLabel: 'Hospedaje en Maps'
+                    },
+                    {
+                        id: 'v2', time: '20:30', transport: '🚶‍♂️ A pie (5 min · 2 cuadras)',
+                        title: 'Caminata por el Malecón Peatonal de Playa Spratt Bight',
+                        address: 'Cl. 1 #2-24 a 2-244, Malecón Spratt Bight',
+                        desc: 'Primer contacto con la brisa del Mar de los 7 Colores y ambiente nocturno del centro.',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJvRki-f-lBY8Re7_bZx-uyDA',
+                        mapsLabel: 'Malecón en Maps'
+                    },
+                    {
+                        id: 'v3', time: '21:00', transport: '🚶‍♂️ A pie (5-8 min)',
+                        title: 'Cena de bienvenida: Perú Wok o Beer Station',
+                        address: 'Perú Wok: Cl. 1 #1a-2 (hasta 12 AM) | Beer Station: Av. Colombia #55a1 (hasta 2 AM)',
+                        desc: 'Dos opciones excelentes abiertas tarde el viernes para cenar rico sin afanes.',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJS6TjHVWvBY8RWAMASkaGfLM',
+                        mapsLabel: 'Perú Wok en Maps',
+                        maps2: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJtRTEOFWvBY8RkTFyaTk0O_A',
+                        maps2Label: 'Beer Station'
+                    }
+                ]
+            },
+            {
+                short: 'Sáb 9 Ene',
+                badge: 'Cayos VIP',
+                title: 'Día de Islas: Johnny Cay + Acuario + Haynes Cay + Manglares',
+                stops: [
+                    {
+                        id: 's1', time: '08:30', transport: '🚶‍♂️ A pie (8-10 min desde hospedaje)',
+                        title: 'Embarque en Muelle Casa de la Cultura, Marina Toninos o Portofino',
+                        address: 'Cra. 1 #21 (Casa de la Cultura) / Cra. 1 (Toninos) / Cra. 1 #2304 (Portofino)',
+                        desc: 'Lleguen puntuales con zapatos acuáticos, careta y efectivo para el impuesto ecológico de Johnny Cay (~$15.000 COP/persona).',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJCa0vwlWvBY8R6DWMFLsMAzM',
+                        mapsLabel: 'Muelle Casa Cultura',
+                        maps2: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJJ9tsilWvBY8RY3Gt3g-nmSY',
+                        maps2Label: 'Marina Toninos'
+                    },
+                    {
+                        id: 's2', time: '09:00 – 16:00', transport: '🚤 Lancha Tour VIP Combinado',
+                        title: 'Johnny Cay + Cayo Acuario + Haynes Cay + Manglares de Old Point',
+                        address: 'Islote Sucre (Johnny Cay), Rose Cay, Haynes Cay y Parque Old Point',
+                        desc: 'Playa y almuerzo isleño en Johnny Cay, cruce caminando por el banco de arena entre Acuario y Haynes Cay con careteo, y paso por los Manglares.',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ9SvpP6eoBY8RA5_pGwCnp6A',
+                        mapsLabel: 'Johnny Cay',
+                        maps2: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1TH-WGvBY8R68lpfcJsiGs',
+                        maps2Label: 'Cayo Acuario'
+                    },
+                    {
+                        id: 's3', time: '19:30', transport: '🚶‍♂️ A pie (10 min)',
+                        title: 'Cena romántica en La Regatta (¡Reservar con días de anticipación!)',
+                        address: 'Cra. 1 #3-121 · Cierra Domingos · Tel: (608) 512 0437',
+                        desc: 'El restaurante más emblemático sobre el mar. Aprovechen el sábado porque los domingos está cerrado.',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJR9MvZP-lBY8RMzIIo3tNTTA',
+                        mapsLabel: 'La Regatta en Maps'
+                    },
+                    {
+                        id: 's4', time: '22:00', transport: '🚶‍♂️ A pie (5-10 min)',
+                        title: 'Cócteles en Banzai Surf Bar o rumba en Coco Loco',
+                        address: 'Banzai: Cra. 1 #4-169 LC 119 | Coco Loco: Cl. 1 #168 (10 PM – 3 AM)',
+                        desc: 'La mejor noche de ambiente y rumba de toda la estadía.',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ5xj75P6lBY8RYVXRL-lMHm0',
+                        mapsLabel: 'Banzai Surf Bar',
+                        maps2: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJWbMdH1WvBY8RWyb1RKIV8mc',
+                        maps2Label: 'Coco Loco'
+                    }
+                ]
+            },
+            {
+                short: 'Dom 10 Ene',
+                badge: 'Vuelta Isla',
+                title: 'Vuelta a la Isla en Moto o Mulita (32 km) + Careteo + Atardecer',
+                stops: [
+                    {
+                        id: 'd1', time: '08:00', transport: '🚶‍♂️ A pie (5 min)',
+                        title: 'Desayuno en Sea Watch Caffe + Foto sin filas en I Love San Andrés',
+                        address: 'Av. Colombia #3-59 (7 AM – 11 PM) y Cl. 1 (Letrero I Love SAI)',
+                        desc: 'Desayuno frente al mar y foto perfecta en el letrero antes de que lleguen los grupos.',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJOWjG3_-lBY8RerUnrSAiRuQ',
+                        mapsLabel: 'Sea Watch Caffe',
+                        maps2: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJS4hxxWKnBY8RgKqu6rufiCU',
+                        maps2Label: 'Letrero I Love SAI'
+                    },
+                    {
+                        id: 'd2', time: '09:30', transport: '🛵 Moto 110cc o 🛺 Mulita (9 AM – 6 PM)',
+                        title: 'Rocky Cay (Cruce a pie + Barco encallado Nicodemus + Careteo)',
+                        address: 'Vía San Luis, costado este (~15 min en moto desde el centro)',
+                        desc: 'Inician la Circunvalar sentido horario. Crucen caminando con el agua a la cintura al islote y hagan snorkel junto al barco encallado.',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJJfk_1IKlBY8Remb-M0RIsvo',
+                        mapsLabel: 'Rocky Cay en Maps'
+                    },
+                    {
+                        id: 'd3', time: '12:30', transport: '🛵 Moto / Mulita (5 min desde Rocky Cay)',
+                        title: 'Almuerzo frente al mar en Donde Francesca + Playa San Luis',
+                        address: 'Playa San Luis · Lun–Dom 11 AM – 5 PM · Tel: 318 616 8547',
+                        desc: 'Pescado fresco y langosta con los pies casi en la arena, seguido de baño en las aguas tranquilas de San Luis.',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJoyLM2RSlBY8RR7DRPzfmjY0',
+                        mapsLabel: 'Donde Francesca',
+                        maps2: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJYcmDsBSlBY8Rob5jEXf3wKc',
+                        maps2Label: 'Playa San Luis'
+                    },
+                    {
+                        id: 'd4', time: '14:30', transport: '🛵 Moto / Mulita (12 min hacia Punta Sur)',
+                        title: 'Parada corta en Mirador Hoyo Soplador (Punta Sur)',
+                        address: 'Punta Sur, Av. Circunvalar (pasar de largo la Cueva de Morgan)',
+                        desc: 'Parada breve para ver el fenómeno del chorro de agua si hay buen oleaje.',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJq6qqquOlBY8R0f5gHMp6sj0',
+                        mapsLabel: 'Hoyo Soplador'
+                    },
+                    {
+                        id: 'd5', time: '15:15', transport: '🛵 Moto / Mulita (10 min costado oeste)',
+                        title: 'Careteo y clavados en Eco Parque West View o La Piscinita',
+                        address: 'Km 11 Vía Circunvalar Oeste · Entrada ~$10.000 COP/p',
+                        desc: 'Aguas profundas llenas de peces de colores, trampolín, tobogán y estatua sumergida de Poseidón.',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJv1twMRmlBY8RNsCw1hfgy_w',
+                        mapsLabel: 'West View en Maps',
+                        maps2: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJr0B9JxmlBY8RHIZIPqqCXi4',
+                        maps2Label: 'La Piscinita'
+                    },
+                    {
+                        id: 'd6', time: '17:15', transport: '🛵 Moto / Mulita → Devolver 6:00 PM',
+                        title: 'Atardecer en El Cove + Panorámica en Primera Iglesia Bautista (La Loma)',
+                        address: 'Bahía El Cove y Barrio La Loma (parte alta de la isla)',
+                        desc: 'Atardecer dorado en El Cove y subida rápida a la iglesia más icónica de la isla. Devuelven vehículo a las 6 PM y cenan en Perú Wok o Beer Station + cócteles en Banzai (abre hasta 1 AM domingos).',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJQQOV7T2lBY8R0EAPFLcUruA',
+                        mapsLabel: 'El Cove en Maps',
+                        maps2: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJa89wxw6mBY8RmbvyhAFkfdg',
+                        maps2Label: 'Iglesia La Loma'
+                    }
+                ]
+            },
+            {
+                short: 'Lun 11 Ene',
+                badge: 'Adrenalina',
+                title: 'Buceo + Motos Acuáticas + Almuerzo Isleño + Compras Duty Free',
+                alert: 'ALERTA MÉDICA DE BUCEO: Terminar el buceo ANTES de las 12:30 PM para cumplir >20 horas antes del vuelo del martes a las 08:40 AM (mínimo PADI 12-18h).',
+                stops: [
+                    {
+                        id: 'l1', time: '08:00', transport: '🚶‍♂️ A pie (8-10 min)',
+                        title: 'Minicurso / Bautismo de Buceo en Centro de Buceo Blue Life (PADI)',
+                        address: 'Cra. 1 #2597 · Tel/WA: 317 434 4015 · ~$230.000 COP/persona',
+                        desc: 'Incluye teoría corta, equipo completo, bote, seguro y fotos bajo el agua. Sin experiencia previa.',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJoZYj4_6lBY8RDEYTO0p1_8g',
+                        mapsLabel: 'Blue Life en Maps'
+                    },
+                    {
+                        id: 'l2', time: '13:00', transport: '🚶‍♂️ A pie (5-8 min)',
+                        title: 'Almuerzo isleño: Capitán Mandy o Miss Celia (Probar Rondón)',
+                        address: 'Capitán Mandy: Av. Providencia #446 | Miss Celia: Cl. 2 (Lun 1–4:30 PM)',
+                        desc: 'Cocina isleña y raizal auténtica en el centro después de salir del mar.',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJt3mr8P6lBY8RRHgdlMSjfPI',
+                        mapsLabel: 'Capitán Mandy',
+                        maps2: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ_3k1eP-lBY8RkHiqcVoVBVA',
+                        maps2Label: 'Miss Celia'
+                    },
+                    {
+                        id: 'l3', time: '15:00', transport: '🚶‍♂️ A pie al muelle / bahía',
+                        title: 'Motos Acuáticas (Jet Ski ~$350k/1h) o Parasailing o Kayak Manglares',
+                        address: 'Bahía de San Andrés / Muelle Portofino / Manglares de Old Point',
+                        desc: 'Pura adrenalina en la tarde: 1 hora de Jet Ski para 2 personas (según autorización marítima), Parasailing (~$230k/p) o Kayak Transparente en Old Point.',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJs_OebP-lBY8REV99ovp9mYY',
+                        mapsLabel: 'Muelle Portofino',
+                        maps2: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJVQKjee2lBY8R66akZO3cHro',
+                        maps2Label: 'Manglares Old Point'
+                    },
+                    {
+                        id: 'l4', time: '17:30 – 20:00', transport: '🚶‍♂️ A pie (zona centro)',
+                        title: 'Compras Duty Free (Av. Providencia / Av. La Playa) + Cena de Despedida',
+                        address: 'Av. Providencia & Malecón Spratt Bight',
+                        desc: 'Último atardecer en el malecón, compras de perfumes/licores libres de impuestos (revisar límite de líquidos en equipaje de mano), cena especial y empaque temprano.',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJvRki-f-lBY8Re7_bZx-uyDA',
+                        mapsLabel: 'Malecón Spratt Bight'
+                    }
+                ]
+            },
+            {
+                short: 'Mar 12 Ene',
+                badge: 'Regreso',
+                title: 'Regreso Directo a Bogotá (Avianca AV 9445)',
+                stops: [
+                    {
+                        id: 'm1', time: '06:00', transport: '🚕 Taxi oficial (5-8 min · ~$25k-$30k)',
+                        title: 'Check-out puntual y traslado al Aeropuerto ADZ (llegar 06:30 AM)',
+                        address: 'Av. Colón, Aeropuerto Internacional Gustavo Rojas Pinilla',
+                        desc: 'Salir máximo a las 06:15 AM para pasar filtros de seguridad de temporada alta con tranquilidad.',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ6cLpdAimBY8RLQWm0QoMloM',
+                        mapsLabel: 'Aeropuerto ADZ'
+                    },
+                    {
+                        id: 'm2', time: '08:40 – 10:45', transport: '✈️ Avianca AV 9445 (Directo)',
+                        title: 'Vuelo ADZ → BOG (Aeropuerto El Dorado)',
+                        address: 'Duración: 2h 05m · Llegada a Bogotá 10:45 AM',
+                        desc: '¡Fin de una estadía aprovechada al 100% en el Mar de los 7 Colores!',
+                        maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ6cLpdAimBY8RLQWm0QoMloM',
+                        mapsLabel: 'Ver ADZ en Maps'
+                    }
+                ]
+            }
+        ];
+
+        function toggleItinStop(id) {
+            state.completedItin[id] = !state.completedItin[id];
+            saveState();
+            updateItinProgress();
+        }
+
+        function updateItinProgress() {
+            let total = 0, done = 0;
+            itineraryDays.forEach(d => d.stops.forEach(s => {
+                total++;
+                if (state.completedItin[s.id]) done++;
+            }));
+            const pct = total ? Math.round((done / total) * 100) : 0;
+            document.getElementById('itin-progress-label').textContent = `${done}/${total} (${pct}%)`;
+            document.getElementById('itin-progress-bar').style.width = `${pct}%`;
+        }
+
+        function renderItinerary() {
+            document.getElementById('day-tabs').innerHTML = itineraryDays.map((d, i) => `
+                <button onclick="state.activeDay=${i}; saveState(); renderItinerary();"
+                    class="shrink-0 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold border transition ${i === state.activeDay ? 'nav-tab-active' : 'bg-white text-slate-600 border-slate-200 hover:border-turquoise'}">
+                    ${d.short}
+                    <span class="ml-1.5 text-[10px] px-2 py-0.5 rounded-full ${i === state.activeDay ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-500'}">${d.badge}</span>
+                </button>
+            `).join('');
+
+            const day = itineraryDays[state.activeDay];
+            document.getElementById('day-panel').innerHTML = `
+                <div class="pb-5 mb-5 border-b border-slate-100">
+                    <span class="text-xs font-bold uppercase tracking-wider text-turquoise">${day.short} · ${day.badge}</span>
+                    <h3 class="font-display text-xl sm:text-2xl font-extrabold text-deepsea mt-0.5">${day.title}</h3>
+                    ${day.alert ? `
+                        <div class="mt-3 p-3.5 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-900 font-semibold flex items-start gap-2.5">
+                            <i data-lucide="alert-octagon" class="w-4 h-4 text-rose-600 shrink-0 mt-0.5"></i>
+                            <span>${day.alert}</span>
+                        </div>
+                    ` : ''}
+                </div>
+                <div class="space-y-4">
+                    ${day.stops.map(s => {
+                        const checked = state.completedItin[s.id] ? 'checked' : '';
+                        return `
+                        <div class="p-4 rounded-2xl border border-slate-200/80 hover:border-turquoise/50 bg-sand/40 transition">
+                            <div class="flex items-start gap-3">
+                                <input type="checkbox" ${checked} onchange="toggleItinStop('${s.id}')" class="mt-1 w-5 h-5 rounded accent-lagoon shrink-0 cursor-pointer">
+                                <div class="flex-1 min-w-0">
+                                    <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                                        <span class="text-xs font-extrabold px-2.5 py-0.5 rounded-lg bg-deepsea text-white">${s.time}</span>
+                                        <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-lg bg-lagoon/10 text-lagoon">${s.transport}</span>
+                                    </div>
+                                    <span class="task-title font-display font-bold text-base text-deepsea block">${s.title}</span>
+                                    <p class="text-[11px] font-semibold text-slate-500 mt-1">📍 ${s.address}</p>
+                                    <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">${s.desc}</p>
+                                    <div class="mt-3 flex flex-wrap gap-2">
+                                        <a href="${s.maps}" target="_blank" rel="noopener noreferrer"
+                                           class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-deepsea text-white text-xs font-bold hover:bg-reef transition">
+                                            📍 Abrir ${s.mapsLabel}
+                                        </a>
+                                        ${s.maps2 ? `
+                                        <a href="${s.maps2}" target="_blank" rel="noopener noreferrer"
+                                           class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-slate-300 text-deepsea text-xs font-bold hover:bg-slate-100 transition">
+                                            📍 ${s.maps2Label}
+                                        </a>` : ''}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>`;
+                    }).join('')}
+                </div>
+            `;
+            updateItinProgress();
+            lucide.createIcons();
+        }
+
+        // ============================================================
+        // DATOS: DIRECTORIO DE OPERADORES Y MUELLES
+        // ============================================================
+        const operatorsData = [
+            { name: 'Centro de Buceo Blue Life (PADI)', tag: 'Buceo Certificado', address: 'Cra. 1 #2597', info: 'Minicurso ~$230.000 COP/p (incluye fotos, seguro, bote y equipo).', tel: '+573174344015', telDisplay: '+57 317 434 4015', wa: '573174344015', web: 'https://bluelifedive.com', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJoZYj4_6lBY8RDEYTO0p1_8g' },
+            { name: 'Marina Toninos', tag: 'Muelle & Lanchas', address: 'Cra. 1, Bahía de San Andrés', info: 'Salidas directas de tours combinados a Johnny Cay, Acuario y Haynes Cay.', tel: '+573204211652', telDisplay: '+57 320 421 1652', wa: '573204211652', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJJ9tsilWvBY8RY3Gt3g-nmSY' },
+            { name: 'Muelle Portofino', tag: 'Muelle & Tours', address: 'Cra. 1 #2304', info: 'Embarcadero tradicional para paseos por la bahía, cayos y actividades náuticas.', tel: '+576085125695', telDisplay: '(608) 512 5695', web: 'https://portofinocaribe.com', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJs_OebP-lBY8REV99ovp9mYY' },
+            { name: 'Muelle Casa de la Cultura', tag: 'Cooperativa Lancheros', address: 'Cra. 1 #21', info: 'Compra directa con la Cooperativa de Lancheros a las 8:30 AM sin intermediarios.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJCa0vwlWvBY8R6DWMFLsMAzM' },
+            { name: 'Turist Angel', tag: 'Tours VIP / Parasail', address: 'San Andrés Isla (Reserva WhatsApp)', info: 'Tours VIP a cayos, Buceo, Pontón y Parasailing (~$230.000 COP/p).', tel: '+573232450820', telDisplay: '+57 323 245 0820', wa: '573232450820', web: 'https://turistangel.com' },
+            { name: 'Guía San Andrés Islas', tag: 'Jet Ski / Motos Acuáticas', address: 'Av. 20 de Julio #4a-26', info: 'Alquiler de motos acuáticas (Jet Ski) por la bahía y Rocky Cay.', tel: '+573153836043', telDisplay: '+57 315 383 6043', wa: '573153836043', web: 'https://guiasanandresislas.com' },
+            { name: 'Aventureros 360 (RNT 284557)', tag: 'Motos, Mulitas & Tours', address: 'San Andrés Isla (RNT Verificado)', info: 'Alquiler formal de motos 110cc, mulitas y paquetes turísticos con RNT.', tel: '+573132159125', telDisplay: '+57 313 215 9125', wa: '573132159125', web: 'https://aventureros360.com.co' },
+            { name: 'Rolling San Andrés / NautyGO', tag: 'Jet Ski & Noche Blanca', address: 'Reserva Online', info: 'Jet Ski 1 hora ~$350.000 COP y cruceros Noche Blanca por la bahía.', web: 'https://rollingsanandres.com', web2: 'https://nautygo.com' }
+        ];
+
+        function renderOperators() {
+            document.getElementById('operators-grid').innerHTML = operatorsData.map(op => `
+                <div class="bg-white rounded-3xl p-5 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-lagoon/10 text-lagoon">${op.tag}</span>
+                        <h4 class="font-display font-bold text-base text-deepsea mt-2">${op.name}</h4>
+                        <p class="text-[11px] font-semibold text-slate-500 mt-1">📍 ${op.address}</p>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">${op.info}</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap gap-2">
+                        ${op.wa ? `<a href="https://wa.me/${op.wa}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-xl bg-emerald-600 text-white text-[11px] font-bold hover:bg-emerald-700 transition">💬 WhatsApp</a>` : ''}
+                        ${op.tel ? `<a href="tel:${op.tel}" class="px-3 py-1.5 rounded-xl bg-slate-100 text-deepsea text-[11px] font-bold hover:bg-slate-200 transition">📞 ${op.telDisplay}</a>` : ''}
+                        ${op.web ? `<a href="${op.web}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-xl bg-sky-50 text-lagoon text-[11px] font-bold hover:bg-sky-100 transition">🌐 Web</a>` : ''}
+                        ${op.maps ? `<a href="${op.maps}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-xl bg-deepsea text-white text-[11px] font-bold hover:bg-reef transition">📍 Google Maps</a>` : ''}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // ============================================================
+        // DATOS: COMIDA, MALECONES Y RUMBA
+        // ============================================================
+        const foodData = [
+            { name: 'Malecón Peatonal / Playa Spratt Bight', cat: 'Malecones', address: 'Cl. 1 #2-24 a 2-244', hours: 'Abierto 24h (mejor 5 PM – 10 PM)', price: 'Gratis', rec: 'Caminata nocturna, atardeceres y brisa frente al mar a 5 min del hospedaje.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJvRki-f-lBY8Re7_bZx-uyDA' },
+            { name: 'La Regatta', cat: 'Cena Especial', address: 'Cra. 1 #3-121', hours: 'Lun–Sáb 12–3 PM y 6:30–10:30 PM', alert: '🚨 ¡Cierra Domingos! Reservar con días de anticipación.', tel: '+576085120437', telDisplay: '(608) 512 0437', price: '$$$$ (~$90k–$140k/p)', rec: 'Pescado en salsa de mariscos, langosta y ambiente romántico sobre el agua.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJR9MvZP-lBY8RMzIIo3tNTTA' },
+            { name: 'Perú Wok', cat: 'Cena Especial', address: 'Cl. 1 #1a-2', hours: 'Lun–Jue 12–11 PM · Vie–Dom 12 PM–12 AM', tel: '+573113052347', telDisplay: '311 305 2347', price: '$$$ (~$60k–$90k/p)', rec: 'Ceviches peruanos, lomo saltado y pisco sour. Ideal viernes o domingo noche.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJS6TjHVWvBY8RWAMASkaGfLM' },
+            { name: 'Capitán Mandy', cat: 'Almuerzo Isleño', address: 'Av. Providencia #446', hours: 'Jue–Mar 12–5 PM (Cierra Mié)', tel: '+573177408106', telDisplay: '317 740 8106', price: '$$ (~$45k–$70k/p)', rec: 'Almuerzo isleño fresco y generoso en el centro.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJt3mr8P6lBY8RRHgdlMSjfPI' },
+            { name: 'Miss Celia Restaurante', cat: 'Almuerzo Isleño', address: 'Cl. 2, Centro', hours: 'Lun, Mié–Sáb 1–4:30 PM', alert: '🚨 ¡Cierra Domingos! Ideal para el lunes 11.', price: '$$ (~$45k–$65k/p)', rec: 'Probar el auténtico Rondón raizal, caracol y breadfruit.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ_3k1eP-lBY8RkHiqcVoVBVA' },
+            { name: 'Donde Francesca', cat: 'Almuerzo Isleño', address: 'Playa San Luis', hours: 'Lun–Dom 11 AM–5 PM', tel: '+573186168547', telDisplay: '318 616 8547', price: '$$$ (~$65k–$95k/p)', rec: 'Pescado frito y mariscos frente a la arena en la vuelta a la isla del domingo.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJoyLM2RSlBY8RR7DRPzfmjY0' },
+            { name: 'Sea Watch Caffe', cat: 'Desayuno/Café', address: 'Av. Colombia #3-59', hours: 'Lun–Dom 7 AM–11 PM', tel: '+573241000751', telDisplay: '324 100 0751', price: '$$ (~$30k–$50k/p)', rec: 'Desayunos completos, café y buena ubicación antes de salir a tours.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJOWjG3_-lBY8RerUnrSAiRuQ' },
+            { name: 'Beer Station', cat: 'Rumba y Bares', address: 'Av. Colombia #55a1', hours: 'Lun–Dom 12 PM–2 AM', tel: '+573164717872', telDisplay: '316 471 7872', price: '$$ (~$40k–$65k/p)', rec: 'Cervezas bien frías, hamburguesas y excelente música hasta tarde.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJtRTEOFWvBY8RkTFyaTk0O_A' },
+            { name: 'Banzai Surf Bar', cat: 'Rumba y Bares', address: 'Cra. 1 #4-169 LC 119', hours: 'Mar–Dom 5 PM–1/2 AM', alert: '🚨 ¡Cierra Lunes!', tel: '+573173751265', telDisplay: '317 375 1265', price: '$$ (~$35k–$55k/p)', rec: 'Cócteles tropicales artesanales con vibra surfera. Ideal sábado y domingo.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ5xj75P6lBY8RYVXRL-lMHm0' },
+            { name: 'Coco Loco Discoteca', cat: 'Rumba y Bares', address: 'Cl. 1 #168', hours: 'Mié–Dom 10 PM–3 AM', alert: '🚨 ¡Cierra Lun–Mar!', tel: '+573167017037', telDisplay: '316 701 7037', price: '$$$ (Cover + tragos)', rec: 'La discoteca más famosa de San Andrés para rumba fuerte el sábado 9.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJWbMdH1WvBY8RWyb1RKIV8mc' }
+        ];
+
+        const foodCats = ['Todos', 'Desayuno/Café', 'Almuerzo Isleño', 'Cena Especial', 'Rumba y Bares', 'Malecones'];
+        let activeFoodCat = 'Todos';
+
+        function renderFood() {
+            document.getElementById('food-filters').innerHTML = foodCats.map(c => `
+                <button onclick="activeFoodCat='${c}'; renderFood();"
+                    class="shrink-0 px-4 py-2 rounded-xl text-xs font-bold border transition ${c === activeFoodCat ? 'pill-active' : 'bg-white text-slate-600 border-slate-200 hover:border-deepsea'}">${c}</button>
+            `).join('');
+
+            const list = activeFoodCat === 'Todos' ? foodData : foodData.filter(f => f.cat === activeFoodCat);
+            document.getElementById('food-grid').innerHTML = list.map(f => `
+                <div class="bg-white rounded-3xl p-5 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-2">
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-coral/15 text-coral">${f.cat}</span>
+                            <span class="text-[11px] font-extrabold text-deepsea">${f.price}</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-deepsea">${f.name}</h3>
+                        <p class="text-[11px] font-semibold text-slate-500 mt-1">📍 ${f.address}</p>
+                        <p class="text-[11px] text-lagoon font-semibold mt-0.5">🕒 ${f.hours}</p>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">${f.rec}</p>
+                        ${f.alert ? `<p class="mt-2.5 p-2 rounded-xl bg-rose-50 border border-rose-200 text-[11px] font-bold text-rose-800">${f.alert}</p>` : ''}
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap gap-2">
+                        <a href="${f.maps}" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 px-3 rounded-xl bg-deepsea text-white text-xs font-bold text-center hover:bg-reef transition">
+                            📍 Google Maps
+                        </a>
+                        ${f.tel ? `<a href="tel:${f.tel}" class="py-2 px-3 rounded-xl bg-slate-100 text-deepsea text-xs font-bold hover:bg-slate-200 transition">📞 ${f.telDisplay}</a>` : ''}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // ============================================================
+        // DATOS: SPOTS DE FOTOS EN PAREJA
+        // ============================================================
+        const photosData = [
+            { id: 'p1', name: 'Letrero "I Love San Andrés"', light: '7:30 – 8:30 AM', tip: 'Ir temprano el domingo tras el desayuno en Sea Watch para tomarla sin filas.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJS4hxxWKnBY8RgKqu6rufiCU' },
+            { id: 'p2', name: 'Rocky Cay + Barco Nicodemus', light: '9:30 – 11:00 AM', tip: 'Sol alto para que el mar se vea turquesa intenso con el barco encallado al fondo.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJJfk_1IKlBY8Remb-M0RIsvo' },
+            { id: 'p3', name: 'Banco de Arena Acuario – Haynes Cay', light: '11:00 AM – 2:00 PM', tip: 'Foto caminando de la mano sobre el agua cristalina en medio del mar.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1TH-WGvBY8R68lpfcJsiGs' },
+            { id: 'p4', name: 'Palmeras y Arena de Johnny Cay', light: '10:00 AM – 1:00 PM', tip: 'Encuadre clásico caribeño bajo las palmeras con el mar de 7 colores detrás.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ9SvpP6eoBY8RA5_pGwCnp6A' },
+            { id: 'p5', name: 'Trampolín y Azul Profundo West View', light: '3:00 – 4:30 PM', tip: 'Foto en acción saltando del trampolín o desde la plataforma con el azul rey.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJv1twMRmlBY8RNsCw1hfgy_w' },
+            { id: 'p6', name: 'Atardecer Dorado en El Cove', light: '5:15 – 6:00 PM', tip: 'Silueta romántica en pareja con el sol cayendo directo sobre el mar.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJQQOV7T2lBY8R0EAPFLcUruA' },
+            { id: 'p7', name: 'Panorámica Primera Iglesia Bautista', light: '4:30 – 5:30 PM', tip: 'Vista en 360° de toda la isla y la iglesia de madera en La Loma.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJa89wxw6mBY8RmbvyhAFkfdg' },
+            { id: 'p8', name: 'Palmeras Solitarias Playa San Luis', light: '12:30 – 2:30 PM', tip: 'Playa menos concurrida ideal para fotos limpias sin gente en el fondo.', maps: 'https://www.google.com/maps/place//data=!4m2!3m1!19sChIJYcmDsBSlBY8Rob5jEXf3wKc' }
+        ];
+
+        function togglePhoto(id) {
+            state.photosTaken[id] = !state.photosTaken[id];
+            saveState();
+            renderPhotos();
+        }
+
+        function renderPhotos() {
+            let taken = 0;
+            document.getElementById('photos-grid').innerHTML = photosData.map((p, idx) => {
+                const isDone = !!state.photosTaken[p.id];
+                if (isDone) taken++;
+                return `
+                <div class="bg-white rounded-3xl p-5 shadow-sm border ${isDone ? 'border-mint bg-emerald-50/30' : 'border-slate-200/80'} flex flex-col justify-between transition">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-2">
+                            <span class="text-[11px] font-extrabold px-2 py-0.5 rounded-lg bg-deepsea text-white">#${idx + 1}</span>
+                            <span class="text-[11px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-lg">☀️ ${p.light}</span>
+                        </div>
+                        <h3 class="font-display font-bold text-base text-deepsea">${p.name}</h3>
+                        <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">${p.tip}</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 space-y-2">
+                        <label class="flex items-center gap-2 cursor-pointer text-xs font-bold ${isDone ? 'text-emerald-700' : 'text-slate-600'}">
+                            <input type="checkbox" ${isDone ? 'checked' : ''} onchange="togglePhoto('${p.id}')" class="w-4 h-4 accent-emerald-600 cursor-pointer">
+                            <span>${isDone ? '¡Foto tomada! 📸' : 'Marcar foto tomada 📸'}</span>
+                        </label>
+                        <a href="${p.maps}" target="_blank" rel="noopener noreferrer" class="block w-full py-2 px-3 rounded-xl bg-deepsea text-white text-xs font-bold text-center hover:bg-reef transition">
+                            📍 Abrir en Google Maps
+                        </a>
+                    </div>
+                </div>`;
+            }).join('');
+            document.getElementById('photos-counter').textContent = `${taken} / ${photosData.length}`;
+        }
+
+        // ============================================================
+        // CALCULADORA DE PRESUPUESTO
+        // ============================================================
+        function formatCOP(n) {
+            return '$' + Number(n || 0).toLocaleString('es-CO') + ' COP';
+        }
+
+        function toggleBudgetRow(id) {
+            const r = state.budget.find(b => b.id === id);
+            if (r) { r.enabled = !r.enabled; saveState(); renderBudget(); }
+        }
+
+        function updateBudgetAmount(id, val) {
+            const r = state.budget.find(b => b.id === id);
+            if (r) { r.amount = Math.max(0, parseInt(val, 10) || 0); saveState(); updateBudgetTotals(); }
+        }
+
+        function resetBudgetDefaults() {
+            state.budget = JSON.parse(JSON.stringify(defaultBudget));
+            saveState();
+            renderBudget();
+        }
+
+        function renderBudget() {
+            document.getElementById('budget-rows').innerHTML = state.budget.map(row => `
+                <div class="py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+                    <label class="flex items-start gap-3 cursor-pointer flex-1">
+                        <input type="checkbox" ${row.enabled ? 'checked' : ''} onchange="toggleBudgetRow('${row.id}')" class="mt-0.5 w-4 h-4 accent-lagoon shrink-0">
+                        <div>
+                            <span class="text-xs sm:text-sm font-semibold block ${row.enabled ? 'text-deepsea' : 'text-slate-400 line-through'}">${row.label}</span>
+                            <span class="text-[11px] text-slate-400">${row.cat} · Por persona: ${formatCOP(Math.round(row.amount / 2))}</span>
+                        </div>
+                    </label>
+                    <div class="flex items-center gap-1.5 pl-7 sm:pl-0">
+                        <span class="text-xs text-slate-400 font-bold">$</span>
+                        <input type="number" step="10000" value="${row.amount}" ${!row.enabled ? 'disabled' : ''}
+                            oninput="updateBudgetAmount('${row.id}', this.value)"
+                            class="w-36 px-3 py-1.5 rounded-xl border border-slate-200 text-xs sm:text-sm font-bold text-right text-deepsea disabled:bg-slate-50 disabled:text-slate-400 focus:outline-none focus:ring-2 focus:ring-turquoise">
+                    </div>
+                </div>
+            `).join('');
+            updateBudgetTotals();
+        }
+
+        function updateBudgetTotals() {
+            const byCat = { 'Tours & Mar': 0, 'Comida & Rumba': 0, 'Transporte': 0, 'Impuestos': 0 };
+            state.budget.forEach(r => {
+                if (r.enabled) byCat[r.cat] = (byCat[r.cat] || 0) + r.amount;
+            });
+            const total2 = Object.values(byCat).reduce((a, b) => a + b, 0);
+            document.getElementById('budget-total-2').textContent = formatCOP(total2);
+            document.getElementById('budget-total-1').textContent = formatCOP(Math.round(total2 / 2));
+
+            const colors = { 'Tours & Mar': 'bg-turquoise', 'Comida & Rumba': 'bg-coral', 'Transporte': 'bg-gold', 'Impuestos': 'bg-mint' };
+            document.getElementById('budget-bar').innerHTML = Object.entries(byCat).map(([k, v]) => `
+                <div class="${colors[k]} h-full transition-all duration-300" style="width:${total2 ? (v / total2) * 100 : 0}%"></div>
+            `).join('');
+            document.getElementById('budget-legend').innerHTML = Object.entries(byCat).map(([k, v]) => `
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full ${colors[k]}"></span><span class="text-slate-200">${k}</span></div>
+                    <span class="font-bold text-white">${formatCOP(v)}</span>
+                </div>
+            `).join('');
+        }
+
+        // ============================================================
+        // CHECKLIST PRE-VIAJE
+        // ============================================================
+        const checklistGroups = [
+            {
+                title: '🪪 Documentos & Reservas Clave',
+                items: [
+                    { id: 'ck1', text: 'Tarjeta de Turismo comprada online (ventanilla.sanandres.gov.co) — PDF en celular e impreso' },
+                    { id: 'ck2', text: 'Cédulas originales vigentes (2 adultos) + pases de abordar Avianca' },
+                    { id: 'ck3', text: 'Licencia de conducción original vigente (moto o carro para el domingo)' },
+                    { id: 'ck4', text: 'Reserva confirmada en La Regatta (sábado 9 ene 7:30 PM)' }
+                ]
+            },
+            {
+                title: '🤿 Equipo de Mar, Playa y Efectivo',
+                items: [
+                    { id: 'ck5', text: 'Zapatos acuáticos / escarpines (obligatorios para Rocky Cay y Acuario)' },
+                    { id: 'ck6', text: 'Careta y tubo de snorkel propios' },
+                    { id: 'ck7', text: 'Funda impermeable para celular con cordón de seguridad' },
+                    { id: 'ck8', text: 'Protector solar biodegradable (reef-safe) y gafas de sol' },
+                    { id: 'ck9', text: 'Efectivo en billetes pequeños (impuesto Johnny Cay, taxis, West View)' }
+                ]
+            }
+        ];
+
+        function toggleChecklistItem(id) {
+            state.checkedItems[id] = !state.checkedItems[id];
+            saveState();
+            renderChecklist();
+        }
+
+        function addCustomChecklist(e) {
+            e.preventDefault();
+            const inp = document.getElementById('custom-check-text');
+            const txt = inp.value.trim();
+            if (!txt) return;
+            state.customChecklist.push({ id: 'cust-' + Date.now(), text: txt });
+            inp.value = '';
+            saveState();
+            renderChecklist();
+        }
+
+        function renderChecklist() {
+            const groups = [...checklistGroups];
+            if (state.customChecklist.length) groups.push({ title: '📝 Mis Recordatorios', items: state.customChecklist });
+
+            let total = 0, done = 0;
+            document.getElementById('checklist-grid').innerHTML = groups.map(g => `
+                <div class="p-4 sm:p-5 rounded-2xl bg-warm border border-slate-200/70 space-y-2.5">
+                    <h4 class="font-display font-bold text-sm text-deepsea">${g.title}</h4>
+                    ${g.items.map(it => {
+                        total++;
+                        const checked = !!state.checkedItems[it.id];
+                        if (checked) done++;
+                        return `
+                        <label class="flex items-start gap-2.5 cursor-pointer text-xs text-slate-700">
+                            <input type="checkbox" ${checked ? 'checked' : ''} onchange="toggleChecklistItem('${it.id}')" class="mt-0.5 w-4 h-4 accent-lagoon shrink-0 cursor-pointer">
+                            <span class="task-title leading-snug">${it.text}</span>
+                        </label>`;
+                    }).join('')}
+                </div>
+            `).join('');
+
+            const pct = total ? Math.round((done / total) * 100) : 0;
+            document.getElementById('check-pct').textContent = `${pct}%`;
+            document.getElementById('check-bar').style.width = `${pct}%`;
+        }
+
+        // ============================================================
+        // INICIALIZACIÓN
+        // ============================================================
+        document.addEventListener('DOMContentLoaded', () => {
+            renderItinerary();
+            renderOperators();
+            renderFood();
+            renderPhotos();
+            renderBudget();
+            renderChecklist();
+            switchSection(state.activeSection);
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>
